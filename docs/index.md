@@ -59,6 +59,8 @@ Two prompts I used were:
 
 ## Demo
 
-<!-- Add the recorded demo video here. It should show the live reading and the labeled 30% and 90% test readings. -->
+[Watch the demo video](media/demo.mp4)
+
+![The printed stand with the ESP32 and servo](media/assembly.jpg)
 
 [Project code and CAD files](../README.md)

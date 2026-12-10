@@ -2,9 +2,9 @@
 
 Bad Hair Day is a little character that reacts to NYC humidity. The higher the humidity, the more its hair sticks up. The screen shows the percentage and a message like Frizz Alert.
 
-[Design writeup](docs/index.md)
+[Design blog post on Notion](https://app.notion.com/p/432140829f6881daa567e151ee6e6df2?pvs=204)
 
-<!-- Add the demo GIF here when the original video is available. -->
+![The printed curl moves as the servo turns](docs/media/demo.gif)
 
 ## What you need
 
